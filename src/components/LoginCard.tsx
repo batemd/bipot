@@ -12,6 +12,7 @@ import {
 } from "lucide-react"
 import { toast } from "sonner"
 
+import bidvQr from "@/assets/bidv-qr.png"
 import { ForgotPasswordDialog } from "@/components/ForgotPasswordDialog"
 import { Badge } from "@/components/ui/badge"
 import { Button } from "@/components/ui/button"
@@ -229,8 +230,28 @@ export function LoginCard() {
             </Button>
           </form>
 
+          {/* QR Code Section */}
+          <div className="mt-5 flex items-center gap-3.5 rounded-xl border border-slate-200/80 bg-slate-50/70 p-3">
+            <div className="shrink-0 rounded-lg border border-slate-200 bg-white p-1.5 shadow-2xs">
+              <img
+                src={bidvQr}
+                alt="Mã QR BIDV Vay Tiêu Dùng"
+                className="size-[72px] object-contain"
+              />
+            </div>
+            <div className="flex flex-col text-left">
+              <span className="text-[13px] font-semibold text-slate-800">
+                Quét mã QR để xác thực nhanh
+              </span>
+              <span className="mt-0.5 text-[11.5px] leading-snug text-slate-500">
+                Mở ứng dụng nội bộ BIDV trên thiết bị di động và quét mã để truy
+                cập.
+              </span>
+            </div>
+          </div>
+
           {/* Security Notice */}
-          <Separator className="my-5" />
+          <Separator className="my-4" />
           <div className="flex items-center gap-2 text-[12px] text-slate-500">
             <Shield className="size-4 shrink-0 text-slate-400" />
             <span>Không chia sẻ mật khẩu và mã OTP cho bất kỳ ai.</span>
