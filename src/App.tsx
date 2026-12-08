@@ -1,6 +1,7 @@
-import { FileCheck2, ShieldCheck } from "lucide-react"
+import { FileCheck2, ShieldCheck, Smartphone } from "lucide-react"
 import { toast } from "sonner"
 
+import bidvQr from "@/assets/bidv-qr.png"
 import { BidvBrandHeader } from "@/components/BidvBrandHeader"
 import { LoginCard } from "@/components/LoginCard"
 import { NotFoundPage } from "@/components/NotFoundPage"
@@ -81,7 +82,7 @@ export function App() {
           </div>
 
           {/* Center Orbital Graphic & Headline */}
-          <div className="relative z-10 my-6 flex flex-col items-center text-center">
+          <div className="relative z-10 my-4 flex flex-col items-center text-center">
             <OrbitalSecurityDiagram />
 
             <h1 className="text-[28px] sm:text-[34px] font-bold leading-[1.2] tracking-tight text-white">
@@ -91,7 +92,7 @@ export function App() {
             </h1>
 
             {/* Feature Glass Cards */}
-            <div className="mt-6 grid w-full max-w-[460px] grid-cols-1 sm:grid-cols-2 gap-3">
+            <div className="mt-5 grid w-full max-w-[460px] grid-cols-1 sm:grid-cols-2 gap-3">
               {FEATURES.map((feature) => {
                 const Icon = feature.icon
                 return (
@@ -113,6 +114,27 @@ export function App() {
                   </div>
                 )
               })}
+            </div>
+
+            {/* Mobile Access QR Code Card */}
+            <div className="mt-3 flex w-full max-w-[460px] items-center gap-3.5 rounded-2xl border border-white/15 bg-white/[0.07] p-3 text-left backdrop-blur-md shadow-[0_8px_24px_rgba(0,0,0,0.14),inset_0_1px_0_rgba(255,255,255,0.12)]">
+              <div className="shrink-0 rounded-xl bg-white p-1.5 shadow-sm">
+                <img
+                  src={bidvQr}
+                  alt="Mã QR truy cập ứng dụng BIDV Vay Tiêu Dùng"
+                  className="size-16 object-contain"
+                />
+              </div>
+              <div className="flex flex-col">
+                <div className="flex items-center gap-1.5 text-[13px] font-semibold text-white">
+                  <Smartphone className="size-3.5 text-[#FFC62F]" />
+                  <span>Truy cập trên điện thoại</span>
+                </div>
+                <p className="mt-1 text-[11.5px] leading-snug text-white/75">
+                  Quét mã QR bằng điện thoại để mở nhanh đường dẫn ứng dụng Vay
+                  Tiêu Dùng nội bộ BIDV.
+                </p>
+              </div>
             </div>
           </div>
 
