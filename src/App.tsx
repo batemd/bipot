@@ -3,6 +3,7 @@ import { toast } from "sonner"
 
 import { BidvBrandHeader } from "@/components/BidvBrandHeader"
 import { LoginCard } from "@/components/LoginCard"
+import { NotFoundPage } from "@/components/NotFoundPage"
 import { OrbitalSecurityDiagram } from "@/components/OrbitalSecurityDiagram"
 import { Badge } from "@/components/ui/badge"
 import { Toaster } from "@/components/ui/sonner"
@@ -24,11 +25,24 @@ const FEATURES = [
 ] as const
 
 export function App() {
+  const pathname =
+    typeof window !== "undefined" ? window.location.pathname : "/"
+  const isKnownPath = pathname === "/" || pathname === "/index.html"
+
   const handleSupportClick = () => {
     navigator.clipboard?.writeText("02462692389").catch(() => {})
     toast.info("Tổng đài hỗ trợ kỹ thuật BIDV", {
       description: "Đã sao chép số (024)62.692.389 vào bộ nhớ tạm.",
     })
+  }
+
+  if (!isKnownPath) {
+    return (
+      <>
+        <NotFoundPage />
+        <Toaster position="top-right" richColors />
+      </>
+    )
   }
 
   return (
