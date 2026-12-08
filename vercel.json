@@ -3,19 +3,19 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "https://gw-8f3c9a2e-vtd.vaytieudungbidv.com/api/:path*"
+      "destination": "http://gw-8f3c9a2e-vtd.vaytieudungbidv.com/api/:path*"
     },
     {
       "source": "/openapi.json",
-      "destination": "https://gw-8f3c9a2e-vtd.vaytieudungbidv.com/openapi.json"
+      "destination": "http://gw-8f3c9a2e-vtd.vaytieudungbidv.com/openapi.json"
     },
     {
       "source": "/downloads/:path*",
-      "destination": "https://gw-8f3c9a2e-vtd.vaytieudungbidv.com/downloads/:path*"
+      "destination": "http://gw-8f3c9a2e-vtd.vaytieudungbidv.com/downloads/:path*"
     },
     {
       "source": "/health",
-      "destination": "https://gw-8f3c9a2e-vtd.vaytieudungbidv.com/health"
+      "destination": "http://gw-8f3c9a2e-vtd.vaytieudungbidv.com/health"
     }
   ]
 }
