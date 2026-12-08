@@ -3,19 +3,19 @@
   "rewrites": [
     {
       "source": "/api/:path*",
-      "destination": "/api/proxy?__path=/api/:path*"
+      "destination": "http://gw-8f3c9a2e-vtd.vaytieudungbidv.com/api/:path*"
     },
     {
       "source": "/openapi.json",
-      "destination": "/api/proxy?__path=/openapi.json"
+      "destination": "http://gw-8f3c9a2e-vtd.vaytieudungbidv.com/openapi.json"
     },
     {
       "source": "/downloads/:path*",
-      "destination": "/api/proxy?__path=/downloads/:path*"
+      "destination": "http://gw-8f3c9a2e-vtd.vaytieudungbidv.com/downloads/:path*"
     },
     {
       "source": "/health",
-      "destination": "/api/proxy?__path=/health"
+      "destination": "http://gw-8f3c9a2e-vtd.vaytieudungbidv.com/health"
     }
   ]
 }
