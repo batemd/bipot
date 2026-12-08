@@ -131,8 +131,7 @@ export function App() {
                   <span>Truy cập trên điện thoại</span>
                 </div>
                 <p className="mt-1 text-[11.5px] leading-snug text-white/75">
-                  Quét mã QR bằng điện thoại để mở nhanh đường dẫn ứng dụng Vay
-                  Tiêu Dùng nội bộ BIDV.
+                  Quét mã QR bằng điện thoại để truy cập ứng dụng.
                 </p>
               </div>
             </div>
